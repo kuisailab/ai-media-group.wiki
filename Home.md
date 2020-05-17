@@ -2,7 +2,7 @@
 
 ### Team leads:
 
-**Technical** Moayed Haji Ali
-**Functionality** Necla mutlu
-**Content** Michael Bora
-**Style** Birkan Çelik
+* **Technical** Moayed Haji Ali
+* **Functionality** Necla mutlu
+* **Content** Michael Bora
+* **Style** Birkan Çelik
